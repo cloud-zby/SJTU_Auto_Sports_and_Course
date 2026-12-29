@@ -25,7 +25,7 @@ python main.py --user '...' --password '...' --date 2026-11-30 --venue '学生�
 ```
 参考仓库：https://github.com/Chen-WH/SJTU-Sports.git
 ## 研究生自动抢课
-首先点开选课网站[https://yjsxk.sjtu.edu.cn/yjsxkapp/sys/xsxkapp/course.html](https://yjsxk.sjtu.edu.cn/yjsxkapp/sys/xsxkapp/course.html)，登录之后，按F12键，然后选择“应用程序”-“存储”-“Cookie”-“https://yjsxk.sjtu.edu.cn/”-“GS_SESSIONID”，复制GS_SESSIONID的值（一串数字+字母组合），例如`0172d7897d3a86a7e657f48160683516`。
+首先点开选课网站[https://yjsxk.sjtu.edu.cn/yjsxkapp/sys/xsxkapp/course.html](https://yjsxk.sjtu.edu.cn/yjsxkapp/sys/xsxkapp/course.html)，登录之后，按F12键，然后选择“应用程序” - “存储” - “Cookie” - “https://yjsxk.sjtu.edu.cn/” - “GS_SESSIONID”，复制GS_SESSIONID的值（一串数字+字母组合），例如`0172d7897d3a86a7e657f48160683516`。
 你想抢的课程是，比如《GE6022-人工智能交互技术（GE6022-41000-M01）》
 ```bash
 # 首先看你需要选的班级和课序号在查询到的列表里面的第几个
